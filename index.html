@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medium – Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav>
+  <div class="logo">M</div>
+  <div class="search">
+    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    <input type="text" placeholder="Search"/>
+  </div>
+  <div class="nav-right">
+    <span class="write-btn">✏️ Write</span>
+    <div class="avatar">S</div>
+  </div>
+</nav>
+
+<div class="tags-bar">
+  <span class="tag active">For you</span>
+  <span class="tag">Following</span>
+  <span class="tag">JavaScript</span>
+  <span class="tag">React</span>
+  <span class="tag">AI</span>
+  <span class="tag">Design</span>
+  <span class="tag">Career</span>
+  <span class="tag">Python</span>
+</div>
+
+<div class="container">
+  <main id="feed"></main>
+
+  <aside class="sidebar">
+    <h3>Staff Picks</h3>
+    <div id="staff-picks"></div>
+
+    <hr/>
+
+    <h3>Recommended Topics</h3>
+    <div class="topics">
+      <span class="chip">Programming</span>
+      <span class="chip">React</span>
+      <span class="chip">AI</span>
+      <span class="chip">Design</span>
+      <span class="chip">Career</span>
+      <span class="chip">Python</span>
+      <span class="chip">Startup</span>
+    </div>
+
+    <hr/>
+
+    <h3>Who to Follow</h3>
+    <div id="follow-list"></div>
+  </aside>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
